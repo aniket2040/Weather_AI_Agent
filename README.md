@@ -22,6 +22,8 @@ A modern, intelligent weather application powered by AI that provides real-time 
 
 ---
 
+## DEPLOYED LINK - https://aiweather.streamlit.app
+
 ## 📸 Preview
 
 ┌──────────────────────────────────────────────────────────────────┐
@@ -285,3 +287,4 @@ Discussions: GitHub Discussions
 ⭐ If you find this project helpful, please give it a star!
 
 Made with ❤️ using Python & Streamlit
+
